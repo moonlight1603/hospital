@@ -1,0 +1,6 @@
+.Main-sec-all {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    row-gap: 150px;
+}
